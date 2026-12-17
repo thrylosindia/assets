@@ -66,3 +66,10 @@
 <img width="333" height="447" alt="Screenshot 2026-09-19 at 10 36 58 AM" src="https://github.com/user-attachments/assets/ef0893f6-bcd1-4158-943e-c41e3b41504f" />
 
 <img width="1179" height="1276" alt="photo_2026-12-17 10 55 16" src="https://github.com/user-attachments/assets/a6b2dbb1-f5de-41ad-8b5c-6d75d7790fc0" />
+
+<img width="1254" height="1254" alt="photo_2026-12-17 10 57 57" src="https://github.com/user-attachments/assets/638c180a-bcf9-441e-831a-4bca271bdea0" />
+
+<img width="880" height="1028" alt="photo_2026-12-17 10 58 15" src="https://github.com/user-attachments/assets/b47a2b7c-4c87-4708-8fb0-2f3e0b25a397" />
+
+
+<img width="1086" height="1448" alt="photo_2026-12-17 10 58 20" src="https://github.com/user-attachments/assets/922eb766-131f-4645-a216-d099e089ca3b" />
